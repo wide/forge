@@ -24,7 +24,7 @@
     "prepare": "rimraf lib/ && npm run build"
   },
   "dependencies": {
-    "@faker-js/faker": "10.5.0",
+    "@faker-js/faker": "10.6.0",
     "autoprefixer": "^10.4.24",
     "browser-sync": "^3.0.4",
     "chalk": "^4.1.2",
@@ -34,8 +34,8 @@
     "dotenv": "^17.3.1",
     "favicons": "^7.2.0",
     "fs-extra": "^11.3.3",
-    "glob": "^13.0.3",
-    "js-beautify": "^1.15.4",
+    "glob": "^15.0.3",
+    "js-beautify": "^2.0.3",
     "lodash": "^4.17.23",
     "parcel": "^2.0.0",
     "postcss": "^8.5.6",
